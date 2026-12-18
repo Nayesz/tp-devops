@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.1](https://github.com/Nayesz/tp-devops/compare/v1.3.0...1.3.1) (2026-12-18)
+
+
+### Bug Fixes
+
+* **ci:** remove v prefix from release tags ([d4f5fd6](https://github.com/Nayesz/tp-devops/commit/d4f5fd6550c1dd24baf1a0a034607b08451a99b6))
+* **ci:** remove v prefix from release tags ([#10](https://github.com/Nayesz/tp-devops/issues/10)) ([d4f5fd6](https://github.com/Nayesz/tp-devops/commit/d4f5fd6550c1dd24baf1a0a034607b08451a99b6))
+
 ## [1.3.0](https://github.com/Nayesz/tp-devops/compare/v1.2.1...v1.3.0) (2026-12-17)
 
 
