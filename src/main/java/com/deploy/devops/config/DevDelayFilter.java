@@ -1,3 +1,4 @@
+
 package com.deploy.devops.config;
 
 import jakarta.servlet.FilterChain;
@@ -12,18 +13,28 @@ import org.springframework.web.filter.OncePerRequestFilter;
 import java.io.IOException;
 
 @Component
-@Profile("dev") // Spring solo levanta este filtro si el perfil activo es "dev"
+@Profile("dev")
 public class DevDelayFilter extends OncePerRequestFilter {
 
     @Value("${APP_DELAY_MS:5000}")
     private long delayMs;
 
     @Override
+    protected boolean shouldNotFilter(HttpServletRequest request) {
+        String path = request.getRequestURI();
+
+        return path.startsWith("/actuator/")
+                || path.equals("/actuator")
+                || path.startsWith("/swagger-ui/")
+                || path.equals("/swagger-ui.html")
+                || path.startsWith("/v3/api-docs");
+    }
+
+    @Override
     protected void doFilterInternal(HttpServletRequest request,
                                     HttpServletResponse response,
                                     FilterChain filterChain) throws ServletException, IOException {
 
-        // Solo aplicamos retardo a las rutas de la API
         if (request.getRequestURI().startsWith("/api/") && delayMs > 0) {
             try {
                 Thread.sleep(delayMs);
@@ -33,7 +44,6 @@ public class DevDelayFilter extends OncePerRequestFilter {
             }
         }
 
-        // Continúa con la ejecución normal hacia el controlador
         filterChain.doFilter(request, response);
     }
 }
