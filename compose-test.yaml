@@ -3,11 +3,8 @@ services:
     build:
       context: ./api-tester
     environment:
-      BASE_URL: https://tp-devops-g5-1-1-0.onrender.com
+      BASE_URL: https://tp-devops-final.onrender.com
       ITERATIONS: "3"
       SLEEP_SECONDS: "2"
       MAX_WAIT: "120" # Tiempo de espera antes de comenzar con las pruebas
     restart: unless-stopped
-
-volumes:
-  alloy-data:
