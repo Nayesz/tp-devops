@@ -40,7 +40,7 @@ services:
       - .env-database
     environment:
           - APP_VERSION=${APP_VERSION}
-          - SPRING_PROFILES_ACTIVE=dev
+          - SPRING_PROFILES_ACTIVE=prd
           - METRICS_USERNAME=${METRICS_USERNAME}
           - METRICS_PASSWORD=${METRICS_PASSWORD}
   api-tester:
