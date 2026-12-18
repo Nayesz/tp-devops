@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.5.0](https://github.com/Nayesz/tp-devops/compare/1.4.0...1.5.0) (2026-12-18)
+
+
+### Features
+
+* **observability:** add request correlation ID ([193043c](https://github.com/Nayesz/tp-devops/commit/193043cf690c302a53573ef8f20adbd1118f5e0d))
+* **observability:** add request correlation ID - [#24](https://github.com/Nayesz/tp-devops/issues/24) ([193043c](https://github.com/Nayesz/tp-devops/commit/193043cf690c302a53573ef8f20adbd1118f5e0d))
+* **observability:** add request correlation ID ([#23](https://github.com/Nayesz/tp-devops/issues/23)) ([3009ffc](https://github.com/Nayesz/tp-devops/commit/3009ffc5f643c856c3c42926e31692649271a98f))
+
+
+### Bug Fixes
+
+* **compose:** update Render API URL ([#22](https://github.com/Nayesz/tp-devops/issues/22)) ([4322dd7](https://github.com/Nayesz/tp-devops/commit/4322dd7b4326e7ef0d553434dc9b7f2b49b2bd6e))
+
 ## [1.4.0](https://github.com/Nayesz/tp-devops/compare/1.3.2...1.4.0) (2026-12-18)
 
 
