@@ -41,6 +41,8 @@ services:
     environment:
           - APP_VERSION=${APP_VERSION}
           - SPRING_PROFILES_ACTIVE=dev
+          - METRICS_USERNAME=${METRICS_USERNAME}
+          - METRICS_PASSWORD=${METRICS_PASSWORD}
   api-tester:
     build:
       context: ./api-tester
