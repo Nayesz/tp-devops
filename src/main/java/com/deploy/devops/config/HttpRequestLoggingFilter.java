@@ -10,8 +10,10 @@ import org.slf4j.LoggerFactory;
 import org.slf4j.event.Level;
 import org.springframework.stereotype.Component;
 import org.springframework.web.filter.OncePerRequestFilter;
-
+import org.springframework.core.annotation.Order;
+import org.slf4j.MDC;
 @Component
+@Order(2)
 public class HttpRequestLoggingFilter extends OncePerRequestFilter {
 
     private static final Logger LOGGER =
@@ -39,7 +41,6 @@ public class HttpRequestLoggingFilter extends OncePerRequestFilter {
             double durationMs = (System.nanoTime() - start) / 1_000_000.0;
             Level level = status >= 500 ? Level.ERROR
                     : status >= 400 ? Level.WARN : Level.INFO;
-
             LOGGER.atLevel(level)
                     .addKeyValue("method", request.getMethod())
                     .addKeyValue("path", request.getRequestURI())
