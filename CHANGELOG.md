@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.3.2](https://github.com/Nayesz/tp-devops/compare/1.3.1...1.3.2) (2026-12-18)
+
+
+### Bug Fixes
+
+* **dev-delay:** exclude actuator and swagger endpoints ([0ab8989](https://github.com/Nayesz/tp-devops/commit/0ab898987755b1e9766078758018f8889068f0e9))
+* **dev-delay:** exclude actuator and swagger endpoints ([25b73e5](https://github.com/Nayesz/tp-devops/commit/25b73e5488d545cc98ba8f221deb3e3bf8ce9100))
+* **dev-delay:** exclude actuator and swagger endpoints from artificial latency- [#17](https://github.com/Nayesz/tp-devops/issues/17) ([8b1f57d](https://github.com/Nayesz/tp-devops/commit/8b1f57dbb9e529d4599c41827b6817c53141f8b3))
+
 ## [1.3.1](https://github.com/Nayesz/tp-devops/compare/v1.3.0...1.3.1) (2026-12-18)
 
 
