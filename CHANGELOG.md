@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.4.0](https://github.com/Nayesz/tp-devops/compare/1.3.2...1.4.0) (2026-12-18)
+
+
+### Features
+
+* **security:** protect Prometheus metrics endpoint ([ae1e19d](https://github.com/Nayesz/tp-devops/commit/ae1e19df2d5c4c71da6f0fd88909de24cfa2da45))
+* **security:** protect Prometheus metrics endpoint ([6641d6a](https://github.com/Nayesz/tp-devops/commit/6641d6ae0f6efdea8410c2593b76c5d297034502))
+* **security:** protect Prometheus metrics endpoint ([7672cb9](https://github.com/Nayesz/tp-devops/commit/7672cb91deb682d7d2b96714d06a0e20f1cf58a2))
+
 ## [1.3.2](https://github.com/Nayesz/tp-devops/compare/1.3.1...1.3.2) (2026-12-18)
 
 
